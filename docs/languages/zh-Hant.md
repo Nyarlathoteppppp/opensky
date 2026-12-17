@@ -114,7 +114,7 @@ Mac 與 Windows 下載檔均已簽署，Apple 也已對 Mac 應用程式及磁�
 
 | **Settings → Connection** | 選擇連線與模型 | API / CLI |
 | --- | --- | --- |
-| ChatGPT · Codex | 在 Codex 登入 ChatGPT。停頓後會傳送語音片段與螢幕畫面。語音需選 **Voice** 模型。 | [Codex CLI](https://developers.openai.com/codex/cli/) |
+| ChatGPT · Codex | 在 Codex 登入 ChatGPT。預設語音模式需要標有 **Voice** 的模型，停頓後會傳送語音片段與螢幕畫面。開啟 [**Use local Whisper for voice**](../local.md#using-whisper-with-a-chatgpt-subscription) 後，可使用不支援音訊的視覺模型。語音轉錄與簡單導覽都在本機完成。需要 ChatGPT 處理時，會傳送轉錄文字與螢幕畫面。 | [Codex CLI](https://developers.openai.com/codex/cli/) |
 | Gemini Live · Google AI Studio | 串流傳送音訊與畫面更新，預設 `gemini-4-live`。回覆顯示於指令列，純文字模式則依需要傳送畫面。 | [Google AI Studio](https://aistudio.google.com/apikey) |
 | Gemini Live · OpenRouter | `google/gemini-3.8-live` · realtime alpha | [OpenRouter](https://openrouter.ai/settings/keys) |
 | OpenAI API · Realtime | 預設 `gpt-realtime-2.1`，短指令也可試試 mini。開口時傳送一張截圖，停頓時若畫面有變，再傳送一張。費用與 ChatGPT 分開計算。 | [OpenAI API](https://platform.openai.com/api-keys) |
